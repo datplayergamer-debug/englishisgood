@@ -23,3 +23,8 @@ local.properties
 ~$*
 /evidence/
 /prototype/
+
+# Test sources are kept locally, outside this source distribution.
+/android-studio/app/src/test/
+/android-studio/app/src/androidTest/
+/backend/src/test/

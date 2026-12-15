@@ -17,4 +17,4 @@
 
 Chức năng AI cần biến môi trường `GEMINI_API_KEY` ở backend. Chức năng gửi email đặt lại mật khẩu cần cấu hình SMTP riêng.
 
-Repository chứa mã nguồn, tài nguyên ứng dụng, kiểm thử, cấu hình mẫu và công cụ build. Báo cáo, ảnh kiểm thử, prototype, thư mục build, thư viện tải về và thông tin đăng nhập cục bộ được loại khỏi bản mã nguồn này.
+Repository chứa mã nguồn, tài nguyên ứng dụng, cấu hình mẫu và công cụ build. Mã kiểm thử, báo cáo, ảnh kiểm thử, prototype, thư mục build, thư viện tải về và thông tin đăng nhập cục bộ được loại khỏi bản mã nguồn này.
