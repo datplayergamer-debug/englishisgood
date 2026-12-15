@@ -1,0 +1,3 @@
+spring.datasource.url=jdbc:mysql://127.0.0.1:8889/english_learning_test?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&characterEncoding=UTF-8
+spring.datasource.username=english_test
+spring.datasource.password=REPLACE_WITH_LOCAL_TEST_DB_PASSWORD

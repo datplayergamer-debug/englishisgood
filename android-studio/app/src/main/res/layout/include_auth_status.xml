@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp">
+    <ProgressBar android:id="@+id/auth_progress" android:layout_width="32dp" android:layout_height="32dp"
+        android:layout_gravity="center_horizontal" android:visibility="gone" android:contentDescription="@string/auth_processing" />
+    <TextView android:id="@+id/auth_message" style="@style/Text.Body" android:minHeight="28dp"
+        android:accessibilityLiveRegion="polite" android:textColor="@color/orange" />
+</LinearLayout>

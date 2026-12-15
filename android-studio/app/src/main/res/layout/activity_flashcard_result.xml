@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back_button"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/back"
+            app:icon="@drawable/ic_back" app:iconSize="22dp" app:iconTint="@null" />
+        <TextView android:id="@+id/flashcard_heading" style="@style/Text.Title"
+            android:layout_marginTop="12dp" android:text="@string/flashcard_result_title" />
+        <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/flashcard_result_subtitle" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp" app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="24dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:padding="28dp" android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/flashcard_result_count" style="@style/Text.Title"
+                    android:textSize="42sp" android:textColor="@color/green" android:gravity="center" />
+                <TextView style="@style/Text.Body" android:gravity="center" android:text="@string/flashcard_result_label" />
+                <TextView style="@style/Text.Body" android:gravity="center" android:layout_marginTop="24dp"
+                    android:text="@string/flashcard_result_note" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/flashcard_again"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:layout_marginTop="24dp" android:text="@string/flashcard_again" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/flashcard_to_topic"
+            style="@style/Widget.Material3.Button.OutlinedButton" app:strokeColor="@color/outline" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="8dp"
+            android:text="@string/flashcard_to_topic" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:id="@+id/loading_state" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center"
+        android:padding="24dp" android:accessibilityLiveRegion="polite">
+        <ProgressBar android:layout_width="48dp" android:layout_height="48dp" android:importantForAccessibility="no" />
+        <TextView style="@style/Text.Body" android:gravity="center" android:layout_marginTop="12dp" android:text="@string/loading" />
+    </LinearLayout>
+    <TextView android:id="@+id/empty_state" style="@style/Text.Body" android:padding="24dp"
+        android:gravity="center" android:visibility="gone" android:accessibilityLiveRegion="polite"
+        android:text="@string/empty_vocabulary" />
+    <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+</LinearLayout>

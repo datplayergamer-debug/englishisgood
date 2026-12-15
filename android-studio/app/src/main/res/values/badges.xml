@@ -1,0 +1,17 @@
+<resources>
+    <string name="badges_open">Huy hiệu đã đạt</string>
+    <string name="badges_title">Những cột mốc của bạn.</string>
+    <string name="badges_subtitle">Huy hiệu học tập</string>
+    <string name="badges_streak_name">Bền bỉ 7 ngày</string>
+    <string name="badges_streak_rule">Đạt Streak 7</string>
+    <string name="badges_month_name">Một tháng đều đặn</string>
+    <string name="badges_month_rule">Đạt Streak 30</string>
+    <string name="badges_century_name">Trăm ngày tiến bộ</string>
+    <string name="badges_century_rule">Hoàn thành phiếu trong 100 ngày khác nhau</string>
+    <string name="badges_hard_name">Không ngại thử thách</string>
+    <string name="badges_hard_rule">Hoàn thành một phiếu mức Khó</string>
+    <string name="badges_awarded">Đã đạt</string>
+    <string name="badges_locked">Chưa mở khóa</string>
+    <string name="badges_summary">Đã mở khóa %1$s huy hiệu</string>
+    <string name="badges_continue">Tiếp tục nhịp học hôm nay</string>
+</resources>

@@ -1,0 +1,64 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/daily_completed_panel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <TextView
+        style="@style/Text.Body"
+        android:text="@string/daily_completed_subtitle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_daily_completed"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_daily_streak" />
+
+        <TextView
+            android:id="@+id/daily_completed_streak"
+            style="@style/Text.Title"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:textColor="@color/surface"
+            android:textSize="48sp" />
+
+        <TextView
+            style="@style/Text.Heading"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/daily_completed_encouragement"
+            android:textColor="@color/surface" />
+
+        <TextView
+            android:id="@+id/daily_completed_difficulty"
+            style="@style/Text.Body"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textColor="@color/lime" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/daily_completed_points"
+        style="@style/Text.Heading"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:textColor="@color/green" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/daily_continue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:minHeight="48dp"
+        android:text="@string/daily_continue" />
+</LinearLayout>

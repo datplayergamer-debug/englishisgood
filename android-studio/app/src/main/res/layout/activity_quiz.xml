@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="24dp">
+        <include layout="@layout/include_quiz_back" />
+        <TextView android:id="@+id/quiz_heading" style="@style/Text.Title"
+            android:layout_marginTop="12dp" android:text="@string/quiz_list_title" />
+        <include layout="@layout/include_quiz_loading" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <LinearLayout android:id="@+id/quiz_submission"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="20dp" android:visibility="gone">
+            <TextView android:id="@+id/quiz_submit_status" style="@style/Text.Heading"
+                android:accessibilityLiveRegion="polite" />
+            <TextView android:id="@+id/quiz_submit_error" style="@style/Text.Body"
+                android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quiz_resend"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:layout_marginTop="16dp" android:text="@string/quiz_resend" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quiz_result_open"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:layout_marginTop="16dp" android:text="@string/quiz_result_open" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quiz_restart"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:layout_marginTop="8dp" android:text="@string/quiz_restart" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/quiz_play_content"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+            <TextView android:id="@+id/quiz_position" style="@style/Text.Body"
+                android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/quiz_progress"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:importantForAccessibility="no"
+                app:indicatorColor="@color/green" app:trackColor="@color/outline"
+                app:trackThickness="6dp" app:trackCornerRadius="3dp" />
+            <TextView android:id="@+id/quiz_prompt" style="@style/Text.Heading"
+                android:layout_marginTop="22dp" />
+            <RadioGroup android:id="@+id/quiz_options"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:layout_marginTop="16dp" android:saveEnabled="false">
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/quiz_option_a" style="@style/QuizOption" />
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/quiz_option_b" style="@style/QuizOption" />
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/quiz_option_c" style="@style/QuizOption" />
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/quiz_option_d" style="@style/QuizOption" />
+            </RadioGroup>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="6dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/quiz_previous"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:minHeight="48dp" android:layout_marginEnd="8dp" android:text="@string/quiz_previous" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/quiz_next"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:minHeight="48dp" android:text="@string/quiz_next" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/quiz_check"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:minHeight="48dp" android:text="@string/quiz_check" android:visibility="gone" />
+            </LinearLayout>
+            <TextView android:id="@+id/quiz_answered" style="@style/Text.Body"
+                android:gravity="center" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/quiz_save_status" style="@style/Text.Body"
+                android:gravity="center" android:layout_marginTop="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,5 @@
+<androidx.appcompat.widget.AppCompatTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Text.Body"
+    android:layout_marginTop="18dp" app:drawableStartCompat="@drawable/ic_ai_star"
+    android:drawablePadding="6dp" android:text="@string/ai_notice" />

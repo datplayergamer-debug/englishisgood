@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:paddingHorizontal="24dp" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+        <include layout="@layout/include_quiz_back" />
+        <TextView android:id="@+id/story_heading" style="@style/Text.Title" android:layout_marginTop="12dp" android:text="@string/story_result" />
+        <include layout="@layout/include_quiz_loading" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <LinearLayout android:id="@+id/story_content" android:orientation="vertical"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone">
+        <TextView android:id="@+id/story_score" style="@style/Text.Title" android:layout_marginTop="12dp" />
+        <TextView android:id="@+id/story_progress" style="@style/Text.Body" android:layout_marginTop="12dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/story_review" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/story_review" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

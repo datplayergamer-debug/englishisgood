@@ -1,0 +1,85 @@
+<resources>
+    <string name="ai_tab">AI</string>
+    <string name="ai_lookup_title">Hiểu từ, dùng đúng.</string>
+    <string name="ai_lookup_intro">Tra nghĩa, cách dùng và ví dụ.</string>
+    <string name="ai_lookup_action">Tra cứu từ</string>
+    <string name="ai_lookup_prompt">Bạn muốn khám phá từ nào?</string>
+    <string name="ai_lookup_hint">Ví dụ: confident</string>
+    <string name="ai_examples">Thử một từ quen thuộc</string>
+    <string name="ai_example_confident" translatable="false">confident</string>
+    <string name="ai_example_achieve" translatable="false">achieve</string>
+    <string name="ai_example_develop" translatable="false">develop</string>
+    <string name="ai_practice_tab">Luyện đặt câu</string>
+    <string name="ai_practice_title">Luyện viết tiếng Anh</string>
+    <string name="ai_practice_intro">Viết một câu tiếng Anh bất kỳ để AI kiểm tra chính tả.</string>
+    <string name="ai_sentence_prompt">Câu tiếng Anh của bạn</string>
+    <string name="ai_sentence_hint">Nhập câu tiếng Anh</string>
+    <string name="ai_sentence_limit">Tối đa 300 ký tự.</string>
+    <string name="ai_get_feedback">Kiểm tra chính tả</string>
+    <string name="ai_waiting">Đang chờ phản hồi từ AI…</string>
+    <string name="ai_notice">Nội dung AI là gợi ý học tập và có thể có sai sót.</string>
+    <string name="ai_error_title">Chưa nhận được phản hồi</string>
+    <plurals name="ai_wait_retry">
+        <item quantity="one">Thử lại sau %1$d giây</item>
+        <item quantity="other">Thử lại sau %1$d giây</item>
+    </plurals>
+    <string name="ai_retry">Thử lại</string>
+    <string name="ai_invalid_word">Nhập một từ tiếng Anh tối đa 50 ký tự.</string>
+    <string name="ai_invalid_sentence">Nhập câu từ 1 đến 300 ký tự.</string>
+    <string name="ai_result_intro">Giải thích và ví dụ để bạn dùng từ tự tin hơn.</string>
+    <string name="ai_usage">Cách dùng</string>
+    <string name="ai_nuance">Sắc thái</string>
+    <string name="ai_save">Lưu vào Sổ tay</string>
+    <string name="ai_word_no_longer_available">Từ này vừa thay đổi. Hãy quay lại và tra từ một lần nữa.</string>
+    <string name="ai_saved">Đã lưu vào Sổ tay</string>
+    <string name="ai_saving">Đang lưu…</string>
+    <string name="ai_speak">Phát âm từ</string>
+    <string name="ai_feedback_title">Kết quả kiểm tra chính tả</string>
+    <string name="ai_your_sentence">Câu của bạn</string>
+    <string name="ai_suggested_sentence">Câu đã sửa</string>
+    <string name="ai_issue_fragment">%1$s · %2$s</string>
+    <string name="ai_copy">Sao chép câu đã sửa</string>
+    <string name="ai_copied">Đã sao chép câu đã sửa.</string>
+    <string name="ai_edit_sentence">Sửa câu và thử lại</string>
+    <string name="ai_another_sentence">Viết câu khác</string>
+    <string name="ai_spelling">Chính tả</string>
+    <string name="ai_spelling_correct">Không phát hiện lỗi chính tả.</string>
+    <string name="ai_spelling_errors">Phát hiện lỗi chính tả.</string>
+    <string name="ai_source_label">Từ AI</string>
+    <string name="ai_remove">Bỏ lưu</string>
+    <string name="ai_removing">Đang bỏ lưu…</string>
+
+    <style name="AiAction" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="AiSecondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/outline</item>
+        <item name="backgroundTint">@color/surface</item>
+    </style>
+    <style name="AiField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintEnabled">false</item>
+    </style>
+    <style name="AiCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">20dp</item>
+        <item name="android:background">@drawable/bg_ai_card</item>
+    </style>
+    <string name="ai_translation_title">Nghĩa tiếng Việt</string>
+</resources>

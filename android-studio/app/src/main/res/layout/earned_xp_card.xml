@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/earned_xp_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:background="@drawable/bg_topic"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:visibility="gone">
+
+    <TextView
+        android:id="@+id/earned_xp_label"
+        style="@style/Text.Heading"
+        android:accessibilityLiveRegion="polite" />
+
+    <ProgressBar
+        android:id="@+id/earned_xp_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="10dp"
+        android:importantForAccessibility="no"
+        android:max="100"
+        android:progressBackgroundTint="@color/outline"
+        android:progressTint="@color/green" />
+</LinearLayout>

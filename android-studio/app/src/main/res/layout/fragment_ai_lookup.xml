@@ -1,0 +1,33 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="22dp" android:paddingBottom="24dp">
+        <TextView style="@style/Text.Title" android:id="@+id/ai_heading" android:text="@string/ai_lookup_title" />
+        <TextView style="@style/Text.Body" android:text="@string/ai_lookup_intro" android:layout_marginTop="8dp" />
+        <include layout="@layout/include_ai_modes" />
+        <TextView style="@style/Text.Heading" android:text="@string/ai_lookup_prompt" android:layout_marginTop="20dp" android:labelFor="@id/ai_word_input" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/ai_word_input_field"
+            style="@style/AiField" android:layout_marginTop="8dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/ai_word_input"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:inputType="textNoSuggestions" android:saveEnabled="false" android:textColorHint="@color/text_secondary" android:hint="@string/ai_lookup_hint" android:singleLine="true" android:imeOptions="actionSearch" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_submit" style="@style/AiAction" android:layout_marginTop="18dp" android:text="@string/ai_lookup_action" app:icon="@drawable/ic_ai_search" app:iconGravity="textStart" />
+        <TextView style="@style/Text.Body" android:id="@+id/ai_loading" android:text="@string/ai_waiting" android:layout_marginTop="8dp" android:visibility="gone" android:accessibilityLiveRegion="polite" />
+        <TextView style="@style/Text.Heading" android:text="@string/ai_examples" android:layout_marginTop="18dp" />
+        <com.google.android.material.chip.ChipGroup android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="6dp">
+            <com.google.android.material.chip.Chip android:id="@+id/ai_example_confident"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:text="@string/ai_example_confident" app:chipBackgroundColor="@color/surface" />
+            <com.google.android.material.chip.Chip android:id="@+id/ai_example_achieve"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:text="@string/ai_example_achieve" app:chipBackgroundColor="@color/surface" />
+            <com.google.android.material.chip.Chip android:id="@+id/ai_example_develop"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:text="@string/ai_example_develop" app:chipBackgroundColor="@color/surface" />
+        </com.google.android.material.chip.ChipGroup>
+        <include layout="@layout/include_ai_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

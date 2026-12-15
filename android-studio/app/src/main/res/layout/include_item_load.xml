@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/quiz_loading" style="@style/Text.Body" android:layout_marginTop="20dp"
+        android:accessibilityLiveRegion="polite" android:text="@string/loading" />
+    <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+</LinearLayout>

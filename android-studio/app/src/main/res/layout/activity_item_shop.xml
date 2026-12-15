@@ -1,0 +1,54 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/item_scroll"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="@dimen/screen_padding">
+        <com.google.android.material.button.MaterialButton android:id="@+id/item_back"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            app:icon="@drawable/ic_back" android:text="@string/back" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:gravity="center_vertical">
+            <TextView android:id="@+id/item_title" style="@style/Text.Title" android:layout_width="0dp"
+                android:layout_weight="1" android:text="@string/item_shop_title" />
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="12dp"
+                android:src="@drawable/ic_item_gift" android:background="@drawable/bg_topic" android:scaleType="center"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <TextView android:id="@+id/item_balance" style="@style/Text.Body" android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite" android:visibility="gone" />
+        <include layout="@layout/include_item_load" />
+        <LinearLayout android:id="@+id/item_stock" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:background="@drawable/bg_topic"
+            android:orientation="vertical" android:padding="20dp" android:visibility="gone">
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_item_freeze"
+                android:background="@drawable/bg_item_icon" android:scaleType="center" android:importantForAccessibility="no" />
+            <TextView style="@style/Text.Heading" android:layout_marginTop="15dp" android:text="@string/item_streak_freeze" />
+            <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/item_shop_description" />
+            <TextView android:id="@+id/item_price" style="@style/Text.Body" android:layout_marginTop="14dp"
+                android:textColor="@color/text_primary" android:textStyle="bold" />
+            <TextView android:id="@+id/item_quantity" style="@style/Text.Body" android:layout_marginTop="4dp"
+                android:accessibilityLiveRegion="polite" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/item_buy"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:layout_marginTop="12dp" />
+            <TextView android:id="@+id/item_feedback" style="@style/Text.Body"
+                android:accessibilityLiveRegion="polite" android:visibility="gone" />
+        </LinearLayout>
+        <TextView style="@style/Text.Body" android:background="@drawable/bg_item_icon" android:layout_marginTop="12dp"
+            android:padding="14dp" android:textColor="@color/green" android:text="@string/item_note" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/item_inventory"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="8dp"
+            android:gravity="start|center_vertical" app:icon="@drawable/ic_item_gift" android:text="@string/item_inventory_open" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/item_badges"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:gravity="start|center_vertical" app:icon="@drawable/ic_badge_month" app:iconSize="22dp"
+            android:text="@string/badges_open" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/item_history"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:gravity="start|center_vertical" app:icon="@drawable/ic_item_history" android:text="@string/item_history_open" />
+    </LinearLayout>
+</ScrollView>

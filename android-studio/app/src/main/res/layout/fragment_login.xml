@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back_button" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/back" app:icon="@drawable/ic_back" />
+        <TextView android:id="@+id/auth_heading" style="@style/Text.Title" android:layout_marginTop="16dp" android:text="@string/auth_login_title" />
+        <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/auth_login_subtitle" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:hint="@string/auth_email">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/auth_email" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="56dp" android:inputType="textEmailAddress"
+                android:maxLines="1" android:singleLine="true" android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:hint="@string/auth_password" app:endIconMode="password_toggle">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/auth_password" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="56dp" android:inputType="textPassword"
+                android:maxLines="1" android:singleLine="true" android:imeOptions="actionDone" android:saveEnabled="false" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <include layout="@layout/include_auth_status" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/auth_submit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/auth_login" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/auth_forgot"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/reset_open" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/auth_switch" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/auth_login_switch" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+
+    <application
+        android:name=".TopicApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Improveyoureng">
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.profile-photos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/profile_photo_paths" />
+        </provider>
+        <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.auth.PasswordResetActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.profile.EditProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.profile.ChangePasswordActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.history.AttemptHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.history.AttemptDetailActivity" android:exported="false" />
+        <activity android:name=".ui.daily.DailyPlanActivity" android:exported="false" />
+        <activity android:name=".ui.daily.DailyLevelActivity" android:exported="false" />
+        <activity android:name=".ui.daily.PointHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.badges.BadgesActivity" android:exported="false" />
+        <activity android:name=".ui.items.ItemShopActivity" android:exported="false" />
+        <activity android:name=".ui.items.ItemInventoryActivity" android:exported="false" />
+        <activity android:name=".ui.leaderboard.LeaderboardRulesActivity" android:exported="false" />
+        <activity android:name=".ui.main.MainActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.home.TopicDetailActivity"
+            android:exported="false" />
+        <activity android:name=".ui.notebook.AiWordDetailActivity" android:exported="false" />
+        <activity android:name=".ui.notebook.WordDetailActivity" android:exported="false" />
+        <activity android:name=".ui.flashcard.FlashcardIntroActivity" android:exported="false" />
+        <activity android:name=".ui.flashcard.FlashcardActivity" android:exported="false" />
+        <activity android:name=".ui.flashcard.FlashcardResultActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizIntroActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizResultActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizReviewActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.story.StoryReadActivity" android:exported="false" />
+        <activity android:name=".ui.story.StoryExerciseActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.story.StoryResultActivity" android:exported="false" />
+        <activity android:name=".ui.story.StoryReviewActivity" android:exported="false" />
+        <activity android:name=".ui.story.StoryHistoryActivity" android:exported="false" />
+    </application>
+
+</manifest>

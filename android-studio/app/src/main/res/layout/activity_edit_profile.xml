@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/profile_form" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back_button"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/back" app:icon="@drawable/ic_back" />
+        <TextView style="@style/Text.Title" android:layout_marginTop="12dp"
+            android:accessibilityHeading="true" android:text="@string/profile_edit" />
+        <ImageView android:id="@+id/profile_edit_avatar"
+            android:layout_width="84dp" android:layout_height="84dp" android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal" android:background="@drawable/bg_profile_avatar"
+            android:clipToOutline="true" android:scaleType="centerCrop"
+            android:contentDescription="@string/profile_avatar_preview" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_pick_photo"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:minHeight="48dp"
+            android:text="@string/profile_pick_photo" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_take_photo"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/profile_take_photo" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:hint="@string/auth_name"
+            app:expandedHintEnabled="false">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/profile_edit_name"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="56dp" android:inputType="textPersonName|textCapWords" android:singleLine="true"
+                android:imeOptions="actionDone" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Text.Body" android:layout_marginTop="20dp"
+            android:text="@string/auth_email" />
+        <TextView android:id="@+id/profile_edit_email" style="@style/Text.Body"
+            android:layout_marginTop="4dp" android:textIsSelectable="true" />
+        <TextView android:id="@+id/profile_form_status" style="@style/Text.Body"
+            android:layout_marginTop="12dp" android:accessibilityLiveRegion="polite"
+            android:textColor="@color/orange" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_submit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/profile_save" android:layout_marginTop="20dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

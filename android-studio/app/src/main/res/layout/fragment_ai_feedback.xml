@@ -1,0 +1,29 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="22dp" android:paddingBottom="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_back" style="@style/Widget.Material3.Button.TextButton" android:layout_marginTop="0dp" android:text="@string/back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" app:icon="@drawable/ic_back" app:iconSize="20dp" />
+        <TextView style="@style/Text.Title" android:id="@+id/ai_heading" android:text="@string/ai_feedback_title" android:layout_marginTop="8dp" />
+        <include layout="@layout/include_ai_modes" />
+        <LinearLayout style="@style/AiCard">
+            <TextView style="@style/Text.Heading" android:text="@string/ai_your_sentence" />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_original" android:layout_marginTop="8dp" />
+        </LinearLayout>
+        <TextView style="@style/Text.Heading" android:id="@+id/ai_status" android:layout_marginTop="12dp" />
+        <LinearLayout style="@style/AiCard" android:id="@+id/ai_correction">
+            <TextView style="@style/Text.Heading" android:text="@string/ai_suggested_sentence" />
+            <TextView style="@style/Text.Heading" android:id="@+id/ai_suggested" android:layout_marginTop="8dp" />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_comment" android:layout_marginTop="12dp" />
+            <LinearLayout android:id="@+id/ai_issue_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/ai_copy" style="@style/AiSecondary" android:layout_marginTop="16dp" android:text="@string/ai_copy" app:icon="@drawable/ic_ai_check" app:iconGravity="textStart" />
+        </LinearLayout>
+        <LinearLayout style="@style/AiCard">
+            <TextView style="@style/Text.Heading" android:text="@string/ai_translation_title" />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_translation" android:layout_marginTop="8dp" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_edit" style="@style/AiAction" android:layout_marginTop="16dp" android:text="@string/ai_edit_sentence"  />
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_another" style="@style/AiSecondary" android:layout_marginTop="4dp" android:text="@string/ai_another_sentence"  />
+        <include layout="@layout/include_ai_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

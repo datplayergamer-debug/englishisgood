@@ -1,0 +1,12 @@
+# Copy to .local/mail.properties for profile dev. Keep credentials outside Git.
+auth.reset-from=reset@example.com
+# Optional dedicated Base64 key of at least 32 bytes. If absent, the JWT key is used with a separate HMAC context.
+# auth.reset-pepper=
+spring.mail.host=smtp.example.com
+spring.mail.port=587
+spring.mail.username=
+spring.mail.password=
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+spring.mail.properties.mail.smtp.starttls.required=true
+spring.mail.properties.mail.smtp.ssl.checkserveridentity=true

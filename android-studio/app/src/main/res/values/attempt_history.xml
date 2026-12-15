@@ -1,0 +1,8 @@
+<resources>
+    <string name="attempt_history">Lịch sử làm bài</string>
+    <string name="attempt_detail">Chi tiết lượt làm bài</string>
+    <string name="attempt_empty">Bạn chưa có lượt làm bài đã nộp.</string>
+    <string name="attempt_quiz">Quiz</string>
+    <string name="attempt_story">Truyện · %1$s</string>
+    <string name="attempt_row">%1$s · %2$s / 10\n%3$d / %4$d câu đúng · %5$s</string>
+</resources>

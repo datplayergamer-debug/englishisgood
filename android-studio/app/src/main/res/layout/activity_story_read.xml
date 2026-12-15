@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:paddingHorizontal="24dp" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+        <include layout="@layout/include_quiz_back" />
+        <TextView android:id="@+id/story_heading" style="@style/Text.Title" android:layout_marginTop="12dp" android:text="@string/story_open" />
+        <include layout="@layout/include_quiz_loading" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <TextView android:id="@+id/story_empty" style="@style/Text.Body"
+            android:layout_marginTop="16dp" android:accessibilityLiveRegion="polite"
+            android:text="@string/story_empty" android:visibility="gone" />
+        <LinearLayout android:id="@+id/story_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <com.google.android.material.button.MaterialButton android:id="@+id/story_choose_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/story_choose_mode" />
+            <TextView android:id="@+id/story_text" style="@style/Text.Body" android:layout_marginTop="12dp" />
+            <TextView android:id="@+id/story_translation_heading" style="@style/Text.Heading"
+                android:layout_marginTop="24dp" android:text="@string/story_translation_heading" />
+            <TextView android:id="@+id/story_translation" style="@style/Text.Body"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

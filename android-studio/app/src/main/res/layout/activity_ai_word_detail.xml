@@ -1,0 +1,19 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="22dp" android:paddingBottom="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_back" style="@style/Widget.Material3.Button.TextButton" android:layout_marginTop="0dp" android:text="@string/back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" app:icon="@drawable/ic_back" app:iconSize="20dp" />
+        <TextView style="@style/Text.Title" android:id="@+id/ai_heading" android:text="@string/word_detail_title" android:layout_marginTop="8dp" />
+        <LinearLayout style="@style/AiCard">
+            <TextView style="@style/Text.Body" android:text="@string/ai_source_label" />
+            <TextView style="@style/Text.Title" android:id="@+id/ai_result_word" android:layout_marginTop="8dp" />
+            <TextView style="@style/Text.Heading" android:id="@+id/ai_meaning" android:layout_marginTop="8dp" />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_example_en" android:layout_marginTop="16dp" />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_example_vi" android:layout_marginTop="8dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/ai_remove" style="@style/AiSecondary" android:layout_marginTop="12dp" android:text="@string/ai_remove"  />
+            <TextView style="@style/Text.Body" android:id="@+id/ai_save_error" android:layout_marginTop="8dp" android:visibility="gone" android:accessibilityLiveRegion="polite" />
+        </LinearLayout>
+        <include layout="@layout/include_ai_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

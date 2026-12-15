@@ -1,0 +1,26 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back_button"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/back" app:icon="@drawable/ic_back" />
+        <TextView android:id="@+id/auth_heading" style="@style/Text.Title" android:layout_marginTop="16dp"
+            android:text="@string/reset_email_title" />
+        <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/reset_email_hint" />
+
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="@string/auth_email">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/reset_value"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                android:inputType="textEmailAddress" android:singleLine="true" android:imeOptions="actionDone" android:autofillHints="emailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <include layout="@layout/include_auth_status" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/reset_submit"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/reset_send" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

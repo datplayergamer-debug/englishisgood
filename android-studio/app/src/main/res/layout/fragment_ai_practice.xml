@@ -1,0 +1,21 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="22dp" android:paddingBottom="24dp">
+        <TextView style="@style/Text.Title" android:id="@+id/ai_heading" android:text="@string/ai_practice_title" />
+        <TextView style="@style/Text.Body" android:text="@string/ai_practice_intro" android:layout_marginTop="8dp" />
+        <include layout="@layout/include_ai_modes" />
+        <TextView style="@style/Text.Heading" android:text="@string/ai_sentence_prompt" android:layout_marginTop="12dp" android:labelFor="@id/ai_sentence_input" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/ai_sentence_input_field"
+            style="@style/AiField" android:layout_marginTop="8dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/ai_sentence_input"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:inputType="textCapSentences|textMultiLine" android:saveEnabled="false" android:textColorHint="@color/text_secondary" android:hint="@string/ai_sentence_hint" android:minLines="3" android:gravity="top" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Text.Body" android:text="@string/ai_sentence_limit" android:layout_marginTop="8dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_submit" style="@style/AiAction" android:layout_marginTop="18dp" android:text="@string/ai_get_feedback" app:icon="@drawable/ic_ai_star" app:iconGravity="textStart" />
+        <TextView style="@style/Text.Body" android:id="@+id/ai_loading" android:text="@string/ai_waiting" android:layout_marginTop="8dp" android:visibility="gone" android:accessibilityLiveRegion="polite" />
+        <include layout="@layout/include_ai_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

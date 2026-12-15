@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingVertical="12dp">
+    <TextView android:id="@+id/story_review_text" style="@style/Text.Body" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/story_save_word"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:minHeight="48dp" android:text="@string/notebook_save" />
+</LinearLayout>

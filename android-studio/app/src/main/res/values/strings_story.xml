@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_open">Đọc truyện</string>
+    <string name="story_empty">Chủ đề này chưa có truyện.</string>
+    <string name="story_translation_heading">Bản dịch tiếng Việt</string>
+    <string name="story_translation_missing">Truyện này chưa có bản dịch.</string>
+    <string name="story_choose_mode">Chọn mức điền khuyết</string>
+    <string name="story_exercise">Điền khuyết</string>
+    <string name="story_progress">Ô %1$d/%2$d</string>
+    <string name="story_answer">Nhập từ cho ô hiện tại</string>
+    <string name="story_clear">Xóa câu trả lời</string>
+    <string name="story_previous">Ô trước</string>
+    <string name="story_next">Ô tiếp</string>
+    <string name="story_result">Kết quả điền khuyết</string>
+    <string name="story_score">%1$s / 10</string>
+    <string name="story_result_count">Đúng %1$d/%2$d ô</string>
+    <string name="story_review">Xem lại đáp án</string>
+    <string name="story_review_item">Ô %1$d · %2$s\nBạn điền: %3$s\nĐáp án: %4$s</string>
+    <string name="story_correct">Đúng</string>
+    <string name="story_incorrect">Sai</string>
+    <string name="story_unanswered">Bỏ trống</string>
+    <string name="story_check">Kiểm tra bài</string>
+    <string name="story_confirm">Còn %1$d ô bỏ trống. Ô bỏ trống tính sai. Bạn muốn nộp bài?</string>
+    <string name="story_submit">Nộp bài</string>
+    <string name="story_edit">Sửa bài</string>
+    <string name="story_pending">Bài đang chờ gửi</string>
+    <string name="story_sending">Đang lưu và gửi bài…</string>
+    <string name="story_received">Đã nộp bài</string>
+    <string name="story_resend">Gửi lại</string>
+    <string name="story_saved_word">Đã lưu vào Sổ tay</string>
+    <string name="story_word_unavailable">Từ này hiện không có trong chủ đề.</string>
+    <string name="story_history">Lịch sử truyện</string>
+    <string name="story_history_empty">Bạn chưa nộp bài truyện nào.</string>
+    <string name="story_easy">Dễ</string>
+    <string name="story_hard">Khó</string>
+    <string name="story_history_item">%1$s\n%2$s · %3$s / 10\n%4$s</string>
+
+    <string name="story_mode_title">Chọn một thử thách.</string>
+    <string name="story_mode_easy">Mức Dễ · Word Bank</string>
+    <string name="story_mode_easy_hint">Chọn từ có sẵn cho từng ô trống. Phù hợp khi bạn vừa học xong.</string>
+    <string name="story_mode_easy_action">Luyện ở mức Dễ</string>
+    <string name="story_mode_hard">Mức Khó · Tự nhập</string>
+    <string name="story_mode_hard_hint">Tự nhớ và nhập từ phù hợp với câu chuyện.</string>
+    <string name="story_mode_hard_action">Thử mức Khó</string>
+    <string name="story_mode_matching">So sánh không phân biệt chữ hoa, chữ thường và khoảng trắng đầu cuối. Hãy dùng đúng dạng từ trong truyện.</string>
+</resources>

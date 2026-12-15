@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="40dp">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_point_history" />
+
+    <TextView
+        style="@style/Text.Heading"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="@string/daily_no_points" />
+
+    <TextView
+        style="@style/Text.Body"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="@string/daily_history_empty_hint" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/history_open_plan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:minHeight="48dp"
+        android:text="@string/daily_history_open_plan" />
+</LinearLayout>

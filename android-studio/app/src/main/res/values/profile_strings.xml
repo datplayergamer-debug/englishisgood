@@ -1,0 +1,24 @@
+<resources>
+    <string name="profile_title">Hồ sơ</string>
+    <string name="profile_edit">Chỉnh sửa hồ sơ</string>
+    <string name="profile_password">Đổi mật khẩu</string>
+    <string name="profile_loading">Đang tải hồ sơ…</string>
+    <string name="profile_account_learning">Tài khoản và học tập</string>
+    <string name="profile_save">Lưu thay đổi</string>
+    <string name="profile_current_password">Mật khẩu hiện tại</string>
+    <string name="profile_new_password">Mật khẩu mới</string>
+    <string name="profile_confirm_password">Nhập lại mật khẩu mới</string>
+    <string name="profile_submit_password">Xác nhận đổi mật khẩu</string>
+    <string name="profile_saving">Đang lưu…</string>
+    <string name="profile_invalid_name">Tên hiển thị cần từ 1 đến 100 ký tự.</string>
+    <string name="profile_invalid_current_password">Vui lòng nhập mật khẩu hiện tại hợp lệ.</string>
+    <string name="profile_invalid_new_password">Mật khẩu mới cần ít nhất 12 ký tự và tối đa 72 byte UTF-8.</string>
+    <string name="profile_password_mismatch">Mật khẩu nhập lại chưa khớp.</string>
+    <string name="profile_password_changed">Đã đổi mật khẩu. Vui lòng đăng nhập lại.</string>
+    <string name="profile_avatar_preview">Xem trước ảnh đại diện</string>
+    <string name="profile_pick_photo">Chọn ảnh từ thư viện</string>
+    <string name="profile_take_photo">Chụp ảnh</string>
+    <string name="profile_invalid_photo">Không đọc được ảnh. Hãy chọn hoặc chụp lại.</string>
+    <string name="profile_gallery_unavailable">Thiết bị chưa có ứng dụng chọn ảnh.</string>
+    <string name="profile_camera_unavailable">Không mở được camera. Bạn vẫn có thể chọn ảnh từ thư viện.</string>
+</resources>

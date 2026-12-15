@@ -1,0 +1,22 @@
+<resources>
+    <string name="leaderboard_tab">Xếp hạng</string>
+    <string name="leaderboard_title">Cùng nhau tiến bộ.</string>
+    <string name="leaderboard_subtitle">Bảng xếp hạng tuần</string>
+    <string name="leaderboard_week">Tuần hiện tại</string>
+    <string name="leaderboard_dates">%1$s – %2$s</string>
+    <string name="leaderboard_mine">Thứ hạng của bạn</string>
+    <string name="leaderboard_rank">Hạng %1$d</string>
+    <string name="leaderboard_unranked">Chưa xếp hạng</string>
+    <string name="leaderboard_points">%1$s điểm</string>
+    <string name="leaderboard_empty">Tuần này chưa có người học nào kiếm điểm.</string>
+    <string name="leaderboard_rules_link">Điểm tuần được tính thế nào?</string>
+    <string name="leaderboard_rules_title">Cạnh tranh, cùng tiến bộ.</string>
+    <string name="leaderboard_rules_subtitle">Quy tắc bảng xếp hạng tuần</string>
+    <string name="leaderboard_rules_week">Từ thứ Hai đến Chủ nhật</string>
+    <string name="leaderboard_rules_week_body">Tuần bắt đầu lúc 00:00 thứ Hai theo giờ Việt Nam. Đổi vật phẩm không làm giảm điểm xếp hạng.</string>
+    <string name="leaderboard_rules_rewards">Học đều có ý nghĩa</string>
+    <string name="leaderboard_rules_rewards_body">Điểm tuần gồm điểm nhiệm vụ, thưởng hoàn thành phiếu ngày và điểm học thêm.</string>
+    <string name="leaderboard_rules_tie">Đồng điểm, cùng hạng</string>
+    <string name="leaderboard_rules_tie_body">Nếu hai người cùng hạng 1, người kế tiếp đứng hạng 3. Bảng hiển thị tối đa 20 người học có điểm. Bạn vẫn thấy hạng của mình khi đứng ngoài danh sách.</string>
+    <string name="leaderboard_open_daily">Mở phiếu hôm nay</string>
+</resources>

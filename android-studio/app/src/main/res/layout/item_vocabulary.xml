@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="16dp"
+    android:minHeight="48dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+    <TextView
+        android:id="@+id/word"
+        style="@style/Text.Heading"
+        android:textSize="18sp" />
+    <TextView
+        android:id="@+id/phonetic"
+        style="@style/Text.Body"
+        android:layout_marginTop="4dp" />
+    <TextView
+        android:id="@+id/meaning"
+        style="@style/Text.Body"
+        android:textColor="@color/green"
+        android:layout_marginTop="4dp" />
+    <TextView
+        android:id="@+id/example_en"
+        style="@style/Text.Body"
+        android:layout_marginTop="8dp" />
+    <TextView
+        android:id="@+id/example_vi"
+        style="@style/Text.Body"
+        android:layout_marginTop="4dp" />
+</LinearLayout>

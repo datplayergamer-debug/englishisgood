@@ -1,0 +1,25 @@
+<resources>
+    <string name="item_shop_open">Cửa hàng đổi điểm</string>
+    <string name="item_shop_title">Đổi điểm, giữ nhịp học.</string>
+    <string name="item_balance">Bạn đang có %1$s điểm</string>
+    <string name="item_streak_freeze">Thẻ đóng băng Streak</string>
+    <string name="item_shop_description">Giữ chuỗi ngày học khi bạn bỏ lỡ một ngày. Thẻ tự sử dụng khi cần.</string>
+    <string name="item_price">%1$s điểm / thẻ</string>
+    <string name="item_quantity">Đang giữ %1$d/%2$d thẻ</string>
+    <string name="item_buy">Đổi %1$s điểm</string>
+    <string name="item_retry_purchase">Kiểm tra lại giao dịch</string>
+    <string name="item_purchase_pending">Chưa xác nhận được giao dịch. Hãy kiểm tra lại.</string>
+    <string name="item_purchase_success">Đã đổi một thẻ đóng băng.</string>
+    <string name="item_limit">Bạn đang giữ đủ %1$d thẻ.</string>
+    <string name="item_insufficient">Bạn cần thêm %1$s điểm để đổi thẻ.</string>
+    <string name="item_note">Đổi điểm không ảnh hưởng đến level hoặc điểm xếp hạng.</string>
+    <string name="item_inventory_open">Vật phẩm của bạn</string>
+    <string name="item_inventory_title">Hành trang của bạn.</string>
+    <string name="item_inventory_intro">Vật phẩm hỗ trợ thói quen học tập của bạn.</string>
+    <string name="item_inventory_description">Khi bỏ lỡ một ngày, hệ thống tự dùng một thẻ đã có để giữ Streak.</string>
+    <string name="item_rules">Thẻ hoạt động thế nào?</string>
+    <string name="item_rules_body">Ngày học kết thúc lúc 00:00 theo giờ Việt Nam. Mỗi ngày bỏ lỡ dùng một thẻ. Ngày được bảo vệ giữ Streak hiện tại. Chỉ ngày hoàn thành phiếu mới tăng Streak và được thưởng điểm phiếu. Khi hết thẻ, chuỗi bắt đầu lại ở ngày hoàn thành tiếp theo.</string>
+    <string name="item_history_open">Lịch sử đổi điểm</string>
+    <string name="item_history_purchase">Đổi thẻ đóng băng Streak</string>
+    <string name="item_unavailable">Thẻ đang tạm ngừng mở bán.</string>
+</resources>

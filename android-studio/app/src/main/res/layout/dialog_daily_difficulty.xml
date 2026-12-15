@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+    <include layout="@layout/include_quiz_back"/>
+    <TextView style="@style/Text.Title" android:text="@string/daily_choice_title" android:layout_marginTop="12dp"/>
+    <TextView style="@style/Text.Body" android:text="@string/daily_choice_subtitle" android:id="@+id/choice_subtitle" android:layout_marginTop="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_topic">
+      <RadioButton android:id="@+id/difficulty_easy" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/daily_easy"/>
+      <TextView style="@style/Text.Body" android:id="@+id/difficulty_easy_details"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_topic">
+      <RadioButton android:id="@+id/difficulty_medium" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/daily_medium"/>
+      <TextView style="@style/Text.Body" android:id="@+id/difficulty_medium_details"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_topic">
+      <RadioButton android:id="@+id/difficulty_hard" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/daily_hard"/>
+      <TextView style="@style/Text.Body" android:id="@+id/difficulty_hard_details"/>
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/difficulty_confirm" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="16dp" android:enabled="false"/>
+    <TextView style="@style/Text.Body" android:text="@string/daily_choice_retained" android:layout_marginTop="12dp"/>
+  </LinearLayout>
+</ScrollView>

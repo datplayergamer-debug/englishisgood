@@ -1,0 +1,16 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="22dp" android:paddingBottom="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_back" style="@style/Widget.Material3.Button.TextButton" android:layout_marginTop="0dp" android:text="@string/back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" app:icon="@drawable/ic_back" app:iconSize="20dp" />
+        <ImageView android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="48dp"
+            android:importantForAccessibility="no" android:src="@drawable/ic_ai_error" />
+        <TextView style="@style/Text.Heading" android:id="@+id/ai_heading" android:text="@string/ai_error_title" android:layout_marginTop="18dp" android:gravity="center" />
+        <TextView style="@style/Text.Body" android:id="@+id/ai_error_message" android:layout_marginTop="14dp" android:gravity="center" android:accessibilityLiveRegion="polite" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/ai_retry" style="@style/AiAction" android:layout_marginTop="12dp" android:text="@string/ai_retry" android:layout_width="wrap_content" android:layout_gravity="center_horizontal" />
+        <TextView style="@style/Text.Body" android:id="@+id/ai_loading" android:text="@string/ai_waiting" android:layout_marginTop="8dp" android:visibility="gone" android:accessibilityLiveRegion="polite" />
+        <include layout="@layout/include_ai_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

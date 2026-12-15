@@ -1,0 +1,1 @@
+auth.jwt-secret=REPLACE_WITH_BASE64_RANDOM_32_BYTES

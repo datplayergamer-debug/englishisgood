@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/daily_completed_content" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_summary"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView android:id="@+id/daily_status" style="@style/Text.Heading" android:textColor="@color/surface" android:accessibilityLiveRegion="polite" />
+        <TextView android:id="@+id/daily_summary" style="@style/Text.Body" android:textColor="@color/surface" android:layout_marginTop="6dp" />
+        <TextView android:id="@+id/daily_time" style="@style/Text.Body" android:textColor="@color/surface" android:layout_marginTop="12dp" />
+        <ProgressBar
+            android:id="@+id/daily_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_marginTop="6dp"
+            android:progressTint="@color/lime" android:progressBackgroundTint="@color/surface"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/daily_upgrade"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:minHeight="48dp"
+        android:text="@string/daily_upgrade" />
+    <TextView
+        android:id="@+id/daily_task_heading"
+        style="@style/Text.Heading"
+        android:layout_marginTop="20dp"
+        android:text="@string/daily_tasks" />
+    <LinearLayout
+        android:id="@+id/daily_task_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/daily_level_open"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:minHeight="48dp"
+        android:text="@string/daily_level" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/daily_history_open"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="@string/daily_history" />
+</merge>

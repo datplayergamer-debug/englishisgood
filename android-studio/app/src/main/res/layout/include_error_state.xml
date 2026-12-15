@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp"
+    android:visibility="gone"
+    android:accessibilityLiveRegion="polite">
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_connection"
+        android:importantForAccessibility="no" />
+    <TextView
+        style="@style/Text.Heading"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/load_error" />
+    <TextView
+        android:id="@+id/error_message"
+        style="@style/Text.Body"
+        android:gravity="center"
+        android:layout_marginTop="4dp" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/retry_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginTop="4dp"
+        android:text="@string/retry" />
+</LinearLayout>

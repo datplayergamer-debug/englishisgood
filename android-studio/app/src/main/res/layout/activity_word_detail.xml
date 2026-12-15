@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="@dimen/screen_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:paddingTop="8dp" android:paddingBottom="24dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/back_button" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/back" app:icon="@drawable/ic_back" app:iconSize="22dp" app:iconTint="@null" />
+        <TextView android:id="@+id/word_detail_heading" style="@style/Text.Title" android:layout_marginTop="12dp" android:text="@string/word_detail_title" />
+        <include layout="@layout/include_flashcard_states" />
+        <LinearLayout android:id="@+id/word_detail_content" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="24dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+                    <TextView android:id="@+id/word" style="@style/Text.Title" android:textSize="32sp" />
+                    <TextView android:id="@+id/phonetic" style="@style/Text.Body" android:layout_marginTop="8dp" />
+                    <TextView android:id="@+id/meaning" style="@style/Text.Heading" android:layout_marginTop="20dp" android:textColor="@color/green" />
+                    <TextView android:id="@+id/example_en" style="@style/Text.Body" android:layout_marginTop="16dp" android:textColor="@color/text_primary" />
+                    <TextView android:id="@+id/example_vi" style="@style/Text.Body" android:layout_marginTop="12dp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/flashcard_speak" style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+                        android:layout_marginTop="20dp" app:strokeColor="@color/outline" android:enabled="false" android:text="@string/tts_preparing" />
+                    <TextView android:id="@+id/flashcard_tts_status" style="@style/Text.Body" android:layout_marginTop="8dp"
+                        android:accessibilityLiveRegion="polite" android:text="@string/tts_preparing" />
+                    <include layout="@layout/include_notebook_save" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <TextView style="@style/Text.Body" android:layout_marginTop="16dp" android:textColor="@color/orange" android:text="@string/notebook_account_notice" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

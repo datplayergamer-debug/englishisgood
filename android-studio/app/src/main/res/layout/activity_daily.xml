@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/daily_back"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/back" />
+        <TextView
+            android:id="@+id/daily_heading"
+            style="@style/Text.Title"
+            android:layout_marginTop="12dp" />
+        <TextView
+            style="@style/Text.Body"
+            android:layout_marginTop="6dp"
+            android:id="@+id/daily_demo"
+            android:text="@string/daily_demo" />
+        <TextView
+            android:id="@+id/daily_loading"
+            style="@style/Text.Body"
+            android:layout_marginTop="20dp"
+            android:accessibilityLiveRegion="polite"
+            android:text="@string/loading" />
+        <include android:id="@+id/daily_error" layout="@layout/include_error_state" />
+        <LinearLayout
+            android:id="@+id/daily_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

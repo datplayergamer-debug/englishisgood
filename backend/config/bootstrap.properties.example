@@ -1,0 +1,3 @@
+# Copy into .local/bootstrap.properties, chmod 600. Never commit real secrets.
+bootstrap.admin.email=admin@example.test
+bootstrap.admin.password=REPLACE_WITH_A_RANDOM_PASSWORD

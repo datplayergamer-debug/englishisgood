@@ -1,0 +1,4 @@
+# Copy into .local/database.properties, replace placeholders, chmod 600.
+spring.datasource.url=jdbc:mysql://127.0.0.1:8889/english_learning_dev?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&characterEncoding=UTF-8
+spring.datasource.username=english_dev
+spring.datasource.password=REPLACE_WITH_LOCAL_DB_PASSWORD

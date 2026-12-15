@@ -1,0 +1,18 @@
+<com.google.android.material.button.MaterialButtonToggleGroup xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_modes" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="20dp" android:paddingHorizontal="4dp" android:background="@drawable/bg_ai_switch"
+    app:singleSelection="true" app:selectionRequired="true">
+    <com.google.android.material.button.MaterialButton android:id="@+id/ai_mode_lookup"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:minHeight="48dp" android:paddingHorizontal="4dp" android:gravity="center"
+        android:singleLine="false" android:maxLines="2" android:ellipsize="none" android:textSize="13sp"
+        android:backgroundTint="@color/ai_mode_background" android:text="@string/ai_lookup_action" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/ai_mode_practice"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:minHeight="48dp" android:paddingHorizontal="4dp" android:gravity="center"
+        android:singleLine="false" android:maxLines="2" android:ellipsize="none" android:textSize="13sp"
+        android:backgroundTint="@color/ai_mode_background" android:text="@string/ai_practice_tab" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

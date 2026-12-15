@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingHorizontal="24dp">
+    <include layout="@layout/include_quiz_back" />
+    <TextView android:id="@+id/quiz_heading" style="@style/Text.Title"
+        android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:text="@string/quiz_review_heading" />
+    <include layout="@layout/include_quiz_loading" />
+    <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/quiz_review_list"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:paddingBottom="24dp" android:clipToPadding="false" />
+</LinearLayout>

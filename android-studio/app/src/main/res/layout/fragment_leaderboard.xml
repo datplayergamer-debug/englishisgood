@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/leaderboard_scroll" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <TextView android:id="@+id/leaderboard_title" style="@style/Text.Title" android:layout_width="0dp" android:layout_weight="1"
+                android:text="@string/leaderboard_title" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/leaderboard_rules_icon"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_marginStart="8dp" android:background="@drawable/bg_leaderboard_row"
+                android:foreground="?attr/selectableItemBackground" android:scaleType="center"
+                app:srcCompat="@drawable/ic_leaderboard"
+                android:contentDescription="@string/leaderboard_rules_subtitle" />
+        </LinearLayout>
+        <TextView style="@style/Text.Body" android:text="@string/leaderboard_subtitle"
+            android:layout_marginTop="4dp" />
+
+        <TextView android:id="@+id/leaderboard_loading" style="@style/Text.Body"
+            android:layout_marginTop="24dp" android:accessibilityLiveRegion="polite"
+            android:text="@string/loading" />
+        <include android:id="@+id/leaderboard_error" layout="@layout/include_error_state" />
+
+        <LinearLayout android:id="@+id/leaderboard_content" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:layout_marginTop="22dp" android:padding="18dp"
+                android:background="@drawable/bg_leaderboard_podium">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical">
+                    <TextView style="@style/Text.Body" android:layout_width="wrap_content"
+                        android:background="@drawable/bg_leaderboard_week" android:paddingHorizontal="12dp"
+                        android:paddingVertical="5dp" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/green" android:text="@string/leaderboard_week" />
+                    <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_leaderboard" app:tint="@color/surface"
+                        android:importantForAccessibility="no" />
+                </LinearLayout>
+                <TextView android:id="@+id/leaderboard_dates" style="@style/Text.Body"
+                    android:textColor="@color/surface" android:layout_marginTop="8dp" />
+                <LinearLayout android:id="@+id/leaderboard_podium" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="top" android:baselineAligned="false"
+                    android:layout_marginTop="12dp">
+                    <include android:id="@+id/leaderboard_podium_second" layout="@layout/item_leaderboard_podium"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginTop="18dp" />
+                    <include android:id="@+id/leaderboard_podium_first" layout="@layout/item_leaderboard_podium"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                    <include android:id="@+id/leaderboard_podium_third" layout="@layout/item_leaderboard_podium"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginTop="18dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:id="@+id/leaderboard_mine" style="@style/Text.Heading" android:layout_marginTop="22dp" android:layout_marginBottom="10dp"
+                android:text="@string/leaderboard_mine" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_leaderboard_week" android:gravity="center_vertical"
+                android:padding="14dp" android:accessibilityLiveRegion="polite">
+                <TextView android:id="@+id/leaderboard_my_rank" style="@style/Text.Body"
+                    android:layout_width="0dp" android:layout_weight="1"
+                    android:textColor="@color/green" android:textStyle="bold" />
+                <TextView android:id="@+id/leaderboard_my_points" style="@style/Text.Heading"
+                    android:layout_width="wrap_content" android:layout_marginStart="8dp" />
+            </LinearLayout>
+            <TextView android:id="@+id/leaderboard_empty" style="@style/Text.Body"
+                android:layout_marginTop="16dp" android:text="@string/leaderboard_empty"
+                android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <LinearLayout android:id="@+id/leaderboard_rows" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/leaderboard_rules"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="10dp"
+            android:text="@string/leaderboard_rules_link" />
+    </LinearLayout>
+</ScrollView>

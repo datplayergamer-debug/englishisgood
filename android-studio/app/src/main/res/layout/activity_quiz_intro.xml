@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:paddingHorizontal="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="24dp">
+        <include layout="@layout/include_quiz_back" />
+        <TextView android:id="@+id/quiz_heading" style="@style/Text.Title"
+            android:layout_marginTop="12dp" android:text="@string/quiz_intro_heading" />
+        <include layout="@layout/include_quiz_loading" />
+        <TextView android:id="@+id/quiz_empty" style="@style/Text.Body"
+            android:layout_marginTop="16dp" android:accessibilityLiveRegion="polite"
+            android:text="@string/quiz_empty" android:visibility="gone" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <LinearLayout android:id="@+id/quiz_intro_content"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+            <TextView android:id="@+id/quiz_intro_title" style="@style/Text.Body" android:layout_marginTop="8dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:background="@drawable/bg_summary"
+                android:orientation="vertical" android:padding="24dp">
+                <TextView android:id="@+id/quiz_count" style="@style/Text.Heading" android:textColor="@color/surface" />
+                <TextView style="@style/Text.Body" android:layout_marginTop="12dp"
+                    android:textColor="@color/lime" android:text="@string/quiz_instructions" />
+            </LinearLayout>
+            <TextView style="@style/Text.Body" android:layout_marginTop="12dp" android:text="@string/quiz_blank_rule" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quiz_start"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:layout_marginTop="20dp" android:text="@string/quiz_start" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

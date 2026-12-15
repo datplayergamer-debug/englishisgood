@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="vi">
+    <string name="quiz_open">Quiz</string>
+    <string name="quiz_list_title">Quiz theo chủ đề</string>
+    <string name="quiz_empty">Chủ đề này chưa có Quiz công khai.</string>
+    <string name="quiz_intro_heading">Bạn nhớ được bao nhiêu?</string>
+    <string name="quiz_intro_count">%1$d câu hỏi · 4 lựa chọn mỗi câu</string>
+    <string name="quiz_instructions">Chọn một đáp án cho mỗi câu. Bạn có thể quay lại sửa và làm tiếp khi mất mạng.</string>
+    <string name="quiz_blank_rule">Bài làm không giới hạn thời gian. Câu bỏ trống tính sai khi chấm điểm.</string>
+    <string name="quiz_start">Bắt đầu Quiz</string>
+    <string name="quiz_restart">Làm lại Quiz</string>
+    <string name="quiz_resume">Làm tiếp</string>
+    <string name="quiz_position">Câu %1$d / %2$d</string>
+    <string name="quiz_option">%1$s. %2$s</string>
+    <string name="quiz_previous">Câu trước</string>
+    <string name="quiz_next">Câu tiếp</string>
+    <string name="quiz_answered">Đã trả lời %1$d/%2$d câu</string>
+    <string name="quiz_saving">Đang lưu bản nháp…</string>
+    <string name="quiz_draft_saved">Đã lưu bản nháp trên thiết bị</string>
+    <string name="quiz_draft_unsaved">Thay đổi chưa được lưu</string>
+    <string name="quiz_check">Kiểm tra bài</string>
+    <string name="quiz_check_complete">Bạn đã trả lời tất cả các câu. Bạn có thể nộp bài hoặc làm tiếp.</string>
+    <string name="quiz_check_blanks">Bạn còn %1$d câu bỏ trống. Câu bỏ trống được tính sai khi nộp bài.</string>
+    <string name="quiz_keep_editing">Làm tiếp</string>
+    <string name="quiz_keep_draft">Giữ bản nháp</string>
+
+    <string name="quiz_submit">Nộp bài</string>
+    <string name="quiz_sending">Đang gửi bài…</string>
+    <string name="quiz_pending">Bài đang chờ gửi</string>
+    <string name="quiz_submit_offline">Câu trả lời đã lưu trên thiết bị. Khi có mạng, bấm Gửi lại.</string>
+    <string name="quiz_resend">Gửi lại</string>
+    <string name="quiz_submitted">Đã nộp bài</string>
+
+    <string name="quiz_result_open">Xem kết quả</string>
+    <string name="quiz_result_heading">Kết quả Quiz</string>
+    <string name="quiz_score">%1$s / 10 điểm</string>
+    <string name="quiz_correct_count">%1$d / %2$d câu đúng</string>
+    <string name="quiz_review_open">Xem đáp án và giải thích</string>
+    <string name="quiz_review_heading">Xem lại đáp án</string>
+    <string name="quiz_review_blank">Bỏ trống</string>
+    <string name="quiz_review_correct">Đúng</string>
+    <string name="quiz_review_wrong">Sai</string>
+    <string name="quiz_review_status">Câu %1$d · %2$s</string>
+    <string name="quiz_review_selected">Bạn chọn: %1$s</string>
+    <string name="quiz_review_answer">Đáp án đúng: %1$s</string>
+    <string name="quiz_review_explanation">Giải thích: %1$s</string>
+    <string name="quiz_history_title">Lịch sử Quiz</string>
+    <string name="quiz_history_empty">Bạn chưa có lượt Quiz đã nộp.</string>
+    <string name="quiz_history_row">%1$s / 10 điểm · %2$s</string>
+
+    <style name="QuizOption" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:paddingVertical">10dp</item>
+        <item name="android:fontFamily">@font/be_vietnam_pro_regular</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:saveEnabled">false</item>
+        <item name="android:background">@drawable/bg_quiz_option</item>
+    </style>
+</resources>

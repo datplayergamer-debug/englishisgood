@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.button.MaterialButton android:id="@+id/notebook_save"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+        android:layout_marginTop="16dp" android:enabled="false" android:text="@string/notebook_checking" />
+    <TextView android:id="@+id/notebook_message" style="@style/Text.Body"
+        android:layout_marginTop="8dp" android:textColor="@color/orange" android:visibility="gone"
+        android:accessibilityLiveRegion="polite" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/notebook_retry"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+        android:text="@string/notebook_retry" android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:paddingHorizontal="24dp" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+        <include layout="@layout/include_quiz_back" />
+        <TextView android:id="@+id/story_heading" style="@style/Text.Title" android:layout_marginTop="12dp" android:text="@string/story_exercise" />
+        <include layout="@layout/include_quiz_loading" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <TextView android:id="@+id/story_submission_status" style="@style/Text.Body"
+            android:accessibilityLiveRegion="polite" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/story_retry_draft"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/retry" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/story_resend"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/story_resend" android:visibility="gone" />
+        <LinearLayout android:id="@+id/story_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <TextView android:id="@+id/story_progress" style="@style/Text.Heading" android:layout_marginTop="12dp" />
+            <EditText android:id="@+id/story_answer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:hint="@string/story_answer" android:inputType="textNoSuggestions" android:imeOptions="actionNext" android:singleLine="true" android:maxLength="120" android:saveEnabled="false" android:importantForAutofill="no" />
+            <RadioGroup android:id="@+id/story_bank" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/story_clear" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/story_clear" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/story_previous" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/story_previous" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/story_next" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/story_next" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/story_check"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:text="@string/story_check" />
+            <TextView android:id="@+id/story_text" style="@style/Text.Body" android:layout_marginTop="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

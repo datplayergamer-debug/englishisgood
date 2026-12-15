@@ -1,0 +1,8 @@
+-- Run once as a local MySQL administrator. Replace password placeholders first.
+-- If a schema/account already exists, inspect it rather than dropping or overwriting it.
+CREATE DATABASE english_learning_dev CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+CREATE DATABASE english_learning_test CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+CREATE USER 'english_dev'@'localhost' IDENTIFIED BY 'REPLACE_WITH_RANDOM_DEV_DB_PASSWORD';
+CREATE USER 'english_test'@'localhost' IDENTIFIED BY 'REPLACE_WITH_RANDOM_TEST_DB_PASSWORD';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES ON english_learning_dev.* TO 'english_dev'@'localhost';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES ON english_learning_test.* TO 'english_test'@'localhost';

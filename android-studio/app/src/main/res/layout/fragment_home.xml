@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="24dp">
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/home_app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background"
+        app:elevation="0dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_scrollFlags="scroll|enterAlways">
+            <TextView
+                style="@style/Text.Body"
+                android:layout_marginTop="24dp"
+                android:text="@string/home_greeting" />
+            <TextView
+                android:id="@+id/home_title"
+                style="@style/Text.Title"
+                android:layout_marginTop="8dp"
+                android:text="@string/home_title" />
+            <include layout="@layout/earned_xp_card" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/home_daily"
+                android:layout_width="match_parent"
+                app:cornerRadius="20dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:minHeight="48dp"
+                android:visibility="gone"
+                android:text="@string/daily_title" />
+            <TextView
+                android:id="@+id/topics_heading"
+                style="@style/Text.Heading"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="16dp"
+                android:text="@string/topics_heading" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/topic_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="24dp"
+            android:visibility="gone" />
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/state_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:id="@+id/loading_state"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="24dp"
+                    android:accessibilityLiveRegion="polite">
+                    <ProgressBar
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:importantForAccessibility="no" />
+                    <TextView
+                        style="@style/Text.Body"
+                        android:gravity="center"
+                        android:text="@string/loading"
+                        android:layout_marginTop="12dp" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/empty_state"
+                    style="@style/Text.Body"
+                    android:gravity="center"
+                    android:padding="24dp"
+                    android:visibility="gone"
+                    android:accessibilityLiveRegion="polite"
+                    android:text="@string/empty_topics" />
+                <include
+                    android:id="@+id/error_state"
+                    layout="@layout/include_error_state" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

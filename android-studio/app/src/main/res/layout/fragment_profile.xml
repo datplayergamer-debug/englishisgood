@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView style="@style/Text.Title" android:layout_marginTop="12dp"
+            android:accessibilityHeading="true" android:text="@string/profile_screen_title" />
+        <TextView style="@style/Text.Body" android:layout_marginTop="8dp"
+            android:text="@string/profile_screen_subtitle" />
+        <include layout="@layout/include_quiz_loading" />
+        <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+        <com.google.android.material.card.MaterialCardView android:id="@+id/profile_card" android:visibility="gone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" app:cardBackgroundColor="@color/green"
+            app:cardCornerRadius="20dp" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <ImageView android:id="@+id/profile_avatar"
+                    android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="@drawable/bg_profile_avatar" android:padding="10dp"
+                    android:clipToOutline="true" android:scaleType="centerCrop"
+                    android:importantForAccessibility="no" app:srcCompat="@drawable/ic_nav_profile" />
+                <TextView android:id="@+id/profile_name" style="@style/Text.Heading"
+                    android:layout_marginTop="12dp" android:textColor="@color/surface" />
+                <TextView android:id="@+id/profile_email" style="@style/Text.Body"
+                    android:layout_marginTop="4dp" android:textColor="@color/surface" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <include layout="@layout/earned_xp_card" />
+        <TextView style="@style/Text.Heading" android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" android:accessibilityHeading="true"
+            android:text="@string/profile_account_learning" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_edit"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/profile_edit" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_password"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/profile_password" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/open_attempt_history"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/attempt_history" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/profile_item_shop"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" app:icon="@drawable/ic_item_gift" android:text="@string/item_shop_open" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/logout_button"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/auth_logout" android:textColor="@color/orange" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

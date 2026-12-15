@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+    <include layout="@layout/include_quiz_back"/>
+    <TextView style="@style/Text.Title" android:text="@string/story_mode_title" android:layout_marginTop="12dp"/>
+    <TextView style="@style/Text.Body" android:text="@string/story_open" android:id="@+id/choice_subtitle" android:layout_marginTop="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_topic">
+      <TextView style="@style/Text.Heading" android:text="@string/story_mode_easy"/>
+      <TextView style="@style/Text.Body" android:text="@string/story_mode_easy_hint" android:layout_marginTop="8dp"/>
+      <com.google.android.material.button.MaterialButton android:id="@+id/mode_easy" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="16dp" android:text="@string/story_mode_easy_action"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_topic">
+      <TextView style="@style/Text.Heading" android:text="@string/story_mode_hard"/>
+      <TextView style="@style/Text.Body" android:text="@string/story_mode_hard_hint" android:layout_marginTop="8dp"/>
+      <com.google.android.material.button.MaterialButton android:id="@+id/mode_hard" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="16dp" android:text="@string/story_mode_hard_action"/>
+    </LinearLayout>
+    <TextView style="@style/Text.Body" android:text="@string/story_mode_matching" android:layout_marginTop="16dp"/>
+  </LinearLayout>
+</ScrollView>

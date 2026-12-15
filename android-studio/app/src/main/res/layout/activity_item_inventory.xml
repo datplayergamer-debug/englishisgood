@@ -1,0 +1,37 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/item_scroll"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="@dimen/screen_padding">
+        <com.google.android.material.button.MaterialButton android:id="@+id/item_back"
+            style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            app:icon="@drawable/ic_back" android:text="@string/back" />
+        <TextView android:id="@+id/item_title" style="@style/Text.Title"
+            android:layout_marginTop="12dp" android:text="@string/item_inventory_title" />
+        <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/item_inventory_intro" />
+        <include layout="@layout/include_item_load" />
+        <LinearLayout android:id="@+id/item_stock" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:background="@drawable/bg_topic"
+            android:orientation="vertical" android:padding="20dp" android:visibility="gone">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+                <ImageView android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="12dp"
+                    android:src="@drawable/ic_item_freeze" android:background="@drawable/bg_item_icon"
+                    android:scaleType="center" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/Text.Heading" android:text="@string/item_streak_freeze" />
+                    <TextView android:id="@+id/item_quantity" style="@style/Text.Body"
+                        android:layout_marginTop="4dp" android:accessibilityLiveRegion="polite" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView style="@style/Text.Body"
+                android:layout_marginTop="18dp" android:text="@string/item_inventory_description" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/item_rules"
+                style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="14dp"
+                android:text="@string/item_rules" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

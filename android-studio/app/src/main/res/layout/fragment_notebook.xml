@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/notebook_root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/screen_padding">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/notebook_app_bar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/background" app:elevation="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="24dp" app:layout_scrollFlags="scroll|enterAlways">
+            <TextView android:id="@+id/notebook_heading" style="@style/Text.Title" android:text="@string/notebook_title" />
+            <TextView style="@style/Text.Body" android:layout_marginTop="8dp" android:text="@string/notebook_intro" />
+            <TextView android:id="@+id/notebook_count" style="@style/Text.Heading" android:layout_marginTop="20dp" android:visibility="gone" />
+            <TextView style="@style/Text.Body" android:layout_marginTop="12dp" android:layout_marginBottom="20dp"
+                android:textColor="@color/orange" android:text="@string/notebook_account_notice" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/notebook_list" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:paddingBottom="24dp" android:clipToPadding="false" android:visibility="gone" />
+        <androidx.core.widget.NestedScrollView android:id="@+id/notebook_states" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <LinearLayout android:id="@+id/loading_state" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:orientation="vertical" android:padding="24dp" android:accessibilityLiveRegion="polite">
+                    <ProgressBar android:layout_width="48dp" android:layout_height="48dp" android:importantForAccessibility="no" />
+                    <TextView style="@style/Text.Body" android:layout_marginTop="12dp" android:gravity="center" android:text="@string/loading" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/empty_state" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:paddingVertical="24dp" android:visibility="gone"
+                    android:accessibilityLiveRegion="polite">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_nav_notebook" android:importantForAccessibility="no" />
+                    <TextView style="@style/Text.Heading" android:layout_marginTop="24dp" android:gravity="center" android:text="@string/notebook_empty" />
+                    <TextView style="@style/Text.Body" android:layout_marginTop="12dp" android:gravity="center" android:text="@string/notebook_empty_hint" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/notebook_explore"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+                        android:layout_marginTop="16dp" android:text="@string/notebook_explore" />
+                </LinearLayout>
+                <include android:id="@+id/error_state" layout="@layout/include_error_state" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
