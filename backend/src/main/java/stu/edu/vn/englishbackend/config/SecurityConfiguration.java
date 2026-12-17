@@ -39,6 +39,10 @@ public class SecurityConfiguration {
             if (environment.acceptsProfiles(Profiles.of("dev"))) {
                 auth.requestMatchers(HttpMethod.GET,"/v3/api-docs","/v3/api-docs/**","/swagger-ui.html","/swagger-ui/**").permitAll();
             }
+            if (environment.acceptsProfiles(Profiles.of("dev", "online-demo"))
+                    && environment.getProperty("demo.admin-web.enabled", boolean.class, false)) {
+                auth.requestMatchers(HttpMethod.GET, "/demo-admin/index.html", "/demo-admin/assets/**").permitAll();
+            }
             auth.requestMatchers("/api/v1/admin/**").hasRole("ADMIN");
             auth.requestMatchers("/api/v1/me","/api/v1/me/password","/api/v1/auth/logout").authenticated();
             auth.requestMatchers(HttpMethod.GET, "/api/v1/me/avatar").authenticated();

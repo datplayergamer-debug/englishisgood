@@ -17,11 +17,13 @@ public class PasswordResetMail {
     private final PasswordResetService resets;
     private final ObjectProvider<JavaMailSender> senders;
     private final String from;
+    private final ResetMailRelay relay;
     private final ThreadPoolExecutor queue = new ThreadPoolExecutor(2, 2, 0, TimeUnit.SECONDS,
             new ArrayBlockingQueue<>(8));
 
     public PasswordResetMail(PasswordResetService resets, ObjectProvider<JavaMailSender> senders,
-                             @Value("${auth.reset-from:}") String from) {
+                             @Value("${auth.reset-from:}") String from, ResetMailRelay relay) {
+        this.relay = relay;
         this.resets = resets;
         this.senders = senders;
         this.from = from;
@@ -29,7 +31,7 @@ public class PasswordResetMail {
 
     public void request(String email) {
         var sender = senders.getIfAvailable();
-        if (sender == null || from.isBlank()) {
+        if (!relay.enabled() && (sender == null || from.isBlank())) {
             throw new AuthFailure(503, "RESET_UNAVAILABLE", "Chức năng gửi mã hiện chưa sẵn sàng. Hãy thử lại sau.");
         }
         try {
@@ -38,6 +40,10 @@ public class PasswordResetMail {
                 try {
                     var delivery = resets.issue(email);
                     if (delivery == null) return;
+                    if (relay.enabled()) {
+                        relay.send(delivery.email(), delivery.code());
+                        return;
+                    }
                     var message = new SimpleMailMessage();
                     message.setFrom(from);
                     message.setTo(delivery.email());

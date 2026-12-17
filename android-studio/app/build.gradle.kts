@@ -4,6 +4,7 @@ plugins {
 
 val authBaseUrl = providers.gradleProperty("authBaseUrl").getOrElse("http://127.0.0.1:8080/api/v1")
 val releaseApiBaseUrl = providers.gradleProperty("releaseApiBaseUrl").getOrElse("https://api.example.invalid/api/v1")
+val onlineDemo = providers.gradleProperty("onlineDemo").map { it.toBoolean() }.getOrElse(false)
 val releaseApiUri = uri(releaseApiBaseUrl)
 require(releaseApiUri.scheme == "https" && releaseApiUri.host != null && releaseApiUri.userInfo == null
         && releaseApiUri.query == null && releaseApiUri.fragment == null && !releaseApiBaseUrl.endsWith("/")) {
@@ -32,6 +33,9 @@ android {
             buildConfigField("String", "API_BASE_URL", "\"$authBaseUrl\"")
         }
         release {
+            if (onlineDemo) {
+                applicationIdSuffix = ".online"
+            }
             buildConfigField("String", "API_BASE_URL", "\"$releaseApiBaseUrl\"")
             optimization {
                 enable = true
